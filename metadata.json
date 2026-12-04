@@ -1,0 +1,6 @@
+{
+  "name": "خانه عجیب",
+  "description": "بازی اول‌شخص سه‌بعدی کارتونی و طنز در یک خانه دو طبقه با شرک، باب اسفنجی، پاتریک و پیرزن بدون دندان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
